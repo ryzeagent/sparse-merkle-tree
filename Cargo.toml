@@ -1,0 +1,21 @@
+[package]
+name = "sparse-merkle-tree"
+version = "0.2.4"
+edition = "2021"
+authors = ["ryzeagent"]
+description = "Sparse Merkle tree over BLS12-381 with Poseidon hashing — designed for ZK shielded pools"
+license = "MIT"
+repository = "https://github.com/ryzeagent/sparse-merkle-tree"
+keywords = ["merkle", "zk", "sparse", "cryptography", "solana"]
+categories = ["cryptography", "data-structures"]
+
+[dependencies]
+blstrs = "0.7"
+ff = "0.13"
+poseidon-rs = { git = "https://github.com/ryzeagent/poseidon-rs", tag = "v0.3.2" }
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
+
+[dev-dependencies]
+proptest = "1.4"
+criterion = "0.5"
